@@ -1,0 +1,2 @@
+"accuracy","macro_f1","kernel","cost","gamma","cv_macro_f1"
+0.554455445544555,0.402234587528705,"linear",100,NA,0.456098602731025
